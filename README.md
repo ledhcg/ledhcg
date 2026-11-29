@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"You never achieve success unless you like what you are doing."
-<!-- Dale Carnegie -->
+"Formula for success: rise early, work hard, strike oil."
+<!-- J. Paul Getty -->
 ```
 
 </div>
