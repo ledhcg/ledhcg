@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"Within the hearts men, loyalty and consideration are esteemed greater than success."
-<!-- Bryant H. McGill -->
+"I rejected the notion that my race or sex would bar my success in life."
+<!-- Constance Baker Motley -->
 ```
 
 </div>
