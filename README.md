@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"I rejected the notion that my race or sex would bar my success in life."
-<!-- Constance Baker Motley -->
+"Success makes so many people hate you. I wish it wasn't that way. It would be wonderful to enjoy success without seeing envy in the eyes of those around you."
+<!-- Marilyn Monroe -->
 ```
 
 </div>
