@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"Remember you will not always win. Some days, the most resourceful individual will taste defeat. But there is, in this case, always tomorrow - after you have done your best to achieve success today."
-<!-- Maxwell Maltz -->
+"I just felt it was my job to show that there is no easy way to success, and that anyone who gets even just one Top 40 hit deserves their moment in the sun. I accentuate the positive and eliminate the negative. That is the timeless thing."
+<!-- Casey Kasem -->
 ```
 
 </div>
