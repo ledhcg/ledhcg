@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"The line between failure and success is so fine that we scarcely know when we pass it: so fine that we are often on the line and do not know it."
-<!-- Elbert Hubbard -->
+"The success of a hat definitely lies with balancing the personality of the wearer with the type of occasion. Don't listen to those rules about face shape."
+<!-- Philip Treacy -->
 ```
 
 </div>
