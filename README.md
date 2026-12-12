@@ -18,8 +18,8 @@ ______________________________________________________________ .
 ## .Quote of the Day.
 
 ```html
-"The success of a hat definitely lies with balancing the personality of the wearer with the type of occasion. Don't listen to those rules about face shape."
-<!-- Philip Treacy -->
+"In life, we all struggle and strive to make progress. When will you know you've reached success? A billion dollars is a good sign, but there's a better one - humility."
+<!-- Naveen Jain -->
 ```
 
 </div>
